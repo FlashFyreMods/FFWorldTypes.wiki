@@ -1,4 +1,4 @@
-Welcome to the FFWorldTypes wiki!
+**Welcome to the FFWorldTypes wiki!**
 
 This mod will eventually add several new and interesting world types, mainly intended for alternate and interesting survival gameplay.
 
