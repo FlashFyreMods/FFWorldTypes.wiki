@@ -1,4 +1,4 @@
-The Snowlands world type creates a wintry world where the warmest biomes you will find are regular taiga biomes and hot springs. Mountains are fairly common and glaciers can be found inland. This world type refers to temperature noise as "icyness" and humidity noise as "vegetation". 
+The Snowlands world type creates a wintry world where the warmest biomes you will find are regular taiga biomes and hot springs, and encountering those is uncommon. On the other hand, mountains are fairly common and glaciers can be found inland.
 
 # Biomes
 
