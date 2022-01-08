@@ -36,5 +36,3 @@ The following vanilla biomes can also be found in the world type:
 * Old Growth Pine Taiga
 * Old Growth Spruce Taiga
 * Ice Spikes
-
-# Biome Layout
