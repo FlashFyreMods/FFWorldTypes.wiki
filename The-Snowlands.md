@@ -11,7 +11,7 @@ A cave biome with plenty of ice. What else did you expect?
 A mountain biome with lots of hot spring pools.
 
 ### Geothermal Valley
-A valley biome found somewhat inland with lots of hot spring pools and plenty of underwater magma blocks.
+A valley biome found somewhat inland with lots of hot spring pools, plenty of underwater magma and occasional patches of snow.
 
 ### Snowy Old Growth Pine Taiga
 A snowy version of the standard Old Growth Pine Taiga. 
