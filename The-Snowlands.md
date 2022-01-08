@@ -11,10 +11,10 @@ The Snowlands world type creates a wintry world where the warmest biomes you wil
 ### Geothermal Valley
 
 ### Snowy Old Growth Pine Taiga
-A snowy version of the standard Old Growth Pine Taiga. These only generate when the vegetation noise is at or near highest.
+A snowy version of the standard Old Growth Pine Taiga. 
 
 ### Snowy Old Growth Spruce Taiga
-A snowy version of the standard Old Growth Spruce Taiga. These only generate when the vegetation noise is at or near highest, even higher than the aforementioned Snowy Old Growth Pine Taiga biome.
+A snowy version of the standard Old Growth Spruce Taiga. 
 
 ### Cold River
 A colder variant of the standard river biome which is found between frozen and regular rivers.
