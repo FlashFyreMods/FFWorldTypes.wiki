@@ -1,5 +1,8 @@
 The Snowlands world type creates a wintry world where the warmest biomes you will find are regular taiga biomes and hot springs, and encountering those is uncommon. On the other hand, mountains are fairly common and glaciers can be found inland.
 
+# Terrain Shape
+The overworld will consist of large (common) islands and slightly smaller, more rare islands. Rivers are found on the large islands and will turn into glaciers or saddle valleys further inland. Mountains will form basins when furthest from rivers.
+
 # Biomes
 
 ## New
