@@ -20,6 +20,7 @@ A valley biome found somewhat inland with lots of hot spring pools, plenty of un
 ![](https://i.imgur.com/ymPsSmP.png)
 
 ### Glacier
+A valley biome spawning inland where the surface is entirely ice.
 ![](https://i.imgur.com/xRiqcj0.png)
 ![](https://i.imgur.com/cGbB6jU.png)
 
