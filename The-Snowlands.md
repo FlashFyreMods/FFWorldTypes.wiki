@@ -5,10 +5,13 @@ The Snowlands world type creates a wintry world where the warmest biomes you wil
 ## Custom
 
 ### Icy Caves
+A cave biome with plenty of ice. What else did you expect?
 
 ### Mountain Springs
+A mountain biome with lots of hot spring pools.
 
 ### Geothermal Valley
+A valley biome found somewhat inland with lots of hot spring pools and plenty of underwater magma blocks.
 
 ### Snowy Old Growth Pine Taiga
 A snowy version of the standard Old Growth Pine Taiga. 
