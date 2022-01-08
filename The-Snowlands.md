@@ -19,6 +19,10 @@ A mountain biome with lots of hot spring pools.
 A valley biome found somewhat inland with lots of hot spring pools, plenty of underwater magma and occasional patches of snow.
 ![](https://i.imgur.com/ymPsSmP.png)
 
+### Glacier
+![](https://i.imgur.com/xRiqcj0.png)
+![](https://i.imgur.com/cGbB6jU.png)
+
 ### Snowy Old Growth Pine Taiga
 A snowy version of the standard Old Growth Pine Taiga. 
 
