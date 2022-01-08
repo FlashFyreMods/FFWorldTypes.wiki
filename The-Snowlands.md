@@ -26,11 +26,11 @@ A valley biome spawning inland where the surface is entirely ice.
 ![](https://i.imgur.com/cGbB6jU.png)
 
 ### Snowy Old Growth Pine Taiga
-A snowy version of the standard Old Growth Pine Taiga. 
+A snowy variant of the standard Old Growth Pine Taiga. 
 ![](https://i.imgur.com/vBibvic.png)
 
 ### Snowy Old Growth Spruce Taiga
-A snowy version of the standard Old Growth Spruce Taiga. 
+A snowy variant of the standard Old Growth Spruce Taiga. 
 ![](https://i.imgur.com/qr1tHKF.png)
 
 ### Cold River
