@@ -10,6 +10,7 @@ This world type contains 6 new biomes and 11 vanilla biomes.
 
 ### Icy Caves
 A cave biome with plenty of ice. What else did you expect?
+![](https://i.imgur.com/Brj1ZOV.png)
 
 ### Mountain Springs
 A mountain biome with lots of hot spring pools.
@@ -26,9 +27,11 @@ A valley biome spawning inland where the surface is entirely ice.
 
 ### Snowy Old Growth Pine Taiga
 A snowy version of the standard Old Growth Pine Taiga. 
+![](https://i.imgur.com/vBibvic.png)
 
 ### Snowy Old Growth Spruce Taiga
 A snowy version of the standard Old Growth Spruce Taiga. 
+![](https://i.imgur.com/qr1tHKF.png)
 
 ### Cold River
 A colder variant of the standard river biome which is found between frozen and regular rivers.
