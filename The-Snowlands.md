@@ -2,7 +2,7 @@ The Snowlands world type creates a wintry world where the warmest biomes you wil
 
 # Biomes
 
-## Custom
+## New
 
 ### Icy Caves
 A cave biome with plenty of ice. What else did you expect?
